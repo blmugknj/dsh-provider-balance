@@ -1,4 +1,4 @@
-# dsh-provider-balance · 各服务商余额
+# @bmgn/dsh-provider-balance · 各服务商余额
 
 在 DSH 做两件事：
 
@@ -86,7 +86,7 @@ node --test test/balance.test.mjs
 
 ## 安装
 
-在 DSH desktop profile 的 `package.json` 中将本插件目录加入 `dependencies`（`link:` 或 `file:` 依赖），并把 `dsh-provider-balance` 追加到 `dsh.profile.bundles`。重新安装 profile 依赖并重启 DSH；修改前先备份 profile 配置。
+在 DSH desktop profile 的 `package.json` 中将本插件目录加入 `dependencies`（`link:` 或 `file:` 依赖），并把 `@bmgn/dsh-provider-balance` 追加到 `dsh.profile.bundles`。重新安装 profile 依赖并重启 DSH；修改前先备份 profile 配置。
 
 重启后在当前模型服务商胶囊和顾问余额胶囊中查看余额。API Key 通过 DSH 凭据库或环境变量提供，不会写入插件目录。
 
