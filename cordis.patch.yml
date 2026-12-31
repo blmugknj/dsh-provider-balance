@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-provider-balance
+      name: dsh-provider-balance
+      config: {}

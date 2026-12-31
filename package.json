@@ -1,0 +1,50 @@
+{
+  "name": "dsh-provider-balance",
+  "displayName": "各服务商余额",
+  "version": "0.1.2",
+  "description": "在输入栏显示当前模型服务商的账户余额（DeepSeek、Kimi、GLM、阶跃星辰、MiniMax、PanghuAI），切换服务商自动切换；未开放余额接口的平台给出说明和控制台入口。",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "balance",
+    "quota"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=0.3.0-rc.4 <0.5.0-0"
+  },
+  "scripts": {
+    "test": "node --test test/balance.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/blmugknj/dsh-provider-balance.git"
+  },
+  "homepage": "https://github.com/blmugknj/dsh-provider-balance#readme",
+  "bugs": {
+    "url": "https://github.com/blmugknj/dsh-provider-balance/issues"
+  }
+}
