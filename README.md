@@ -1,3 +1,5 @@
+> 顾问余额只在 DSH 已加载顾问插件时显示；普通余额不依赖顾问。
+
 # @bmgn/dsh-provider-balance · 各服务商余额
 
 在 DSH 做两件事：
